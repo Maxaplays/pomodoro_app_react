@@ -4,9 +4,9 @@ import "./App.css";
 function App() {
   type TimerMode = "focus" | "shortBreak" | "longBreak";
   const timerDurations = {
-    focus: 0.1 * 60,
-    shortBreak: 0.15 * 60,
-    longBreak: 0.15 * 60,
+    focus: 20 * 60,
+    shortBreak: 5 * 60,
+    longBreak: 15 * 60,
   };
   const phases = [0, 1, 2, 3, 4, 5, 6];
   const [completedPhases, setCompletedPhases] = useState(0);
